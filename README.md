@@ -10,6 +10,8 @@ Two platforms (a concave drum and a convex disc) are tilted by a system in [`src
 
 The floor barely moves at all, yet an avatar standing still on it starts to **jitter**: the character controller reacts to these extremely small changes in floor tilt. The preview above shows the avatar standing still on the convex disc while the jitter happens.
 
+Reproduced in the **Decentraland Unity Explorer (desktop) v0.205.0-alpha**.
+
 ## Try it
 
 ```
